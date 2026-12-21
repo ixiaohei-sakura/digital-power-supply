@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 1.0,
-          "corner_smoothing": 2,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.15,
-          "min_island_area": 9.99999999996,
+          "min_island_area": 10.0,
           "min_thickness": 0.15,
           "pad_connection": 2,
           "remove_islands": 0,
@@ -683,7 +683,7 @@
         "uuid": "0a6f980c-8990-4498-a45f-5f179deddbb5"
       }
     ],
-    "used_designators": "Q1-4,D1-6,D10-11,#PWR1-27,#PWR60-76,L1-3,C1-40,C46-47,J1-2,R1-10,R19-28,U1-4,U6-7",
+    "used_designators": "Q1-4,D1-6,D10-11,#PWR1-27,#PWR33,#PWR53,#PWR60-79,L1-3,C1-40,C46-48,C56,J1-2,R1-10,R19-28,U1-4,U6-7,U18",
     "variants": []
   },
   "sheets": [
