@@ -4406,6 +4406,217 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "JLCImport:WAFER-GH1_25-2PLB"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "WAFER-GH1_25-2PLB"
+				(at 0 -8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCImport:WAFER-GH1_25-2PLB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220527/44F824AAC8C2B617205E15955FF9C23D.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1x2P 间距:1.25mm 立贴 系列:GH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C3029368"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "XUNPU(讯普)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "WAFER-GH1.25-2PLB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C3029368 CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PLB WAFER-GH1.25-2PLB XUNPU(讯普)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WAFER-GH1_25-2PLB_0_1"
+				(circle
+					(center -1.27 2.54)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 -3.81) (xy 4.6711 -3.8002) (xy 4.7664 -3.7713) (xy 4.8542 -3.7244) (xy 4.9312 -3.6612)
+						(xy 4.9944 -3.5842) (xy 5.0413 -3.4964) (xy 5.0702 -3.4011) (xy 5.08 -3.302) (xy 5.0702 3.4011)
+						(xy 5.0413 3.4964) (xy 4.9944 3.5842) (xy 4.9312 3.6612) (xy 4.8542 3.7244) (xy 4.7664 3.7713)
+						(xy 4.6711 3.8002) (xy 4.572 3.81) (xy -2.1311 3.8002) (xy -2.2264 3.7713) (xy -2.3142 3.7244)
+						(xy -2.3912 3.6612) (xy -2.4544 3.5842) (xy -2.5013 3.4964) (xy -2.5302 3.4011) (xy -2.54 3.302)
+						(xy -2.5302 -3.4011) (xy -2.5013 -3.4964) (xy -2.4544 -3.5842) (xy -2.3912 -3.6612) (xy -2.3142 -3.7244)
+						(xy -2.2264 -3.7713) (xy -2.1311 -3.8002) (xy -2.032 -3.81) (xy 4.572 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -6.35 90)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 6.35 270)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "R_Small_1"
 			(pin_numbers
 				(hide yes)
@@ -6709,16 +6920,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 156.21) (xy 92.71 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06e19dc3-542f-4676-9937-aaf5809891ca")
-	)
-	(wire
-		(pts
 			(xy -69.85 146.05) (xy -69.85 143.51)
 		)
 		(stroke
@@ -7279,7 +7480,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 156.21) (xy 88.9 156.21)
+			(xy 80.01 156.21) (xy 92.71 156.21)
 		)
 		(stroke
 			(width 0)
@@ -7476,6 +7677,16 @@
 			(type default)
 		)
 		(uuid "617bc71f-14f9-4cec-b2c0-b2178f233d97")
+	)
+	(wire
+		(pts
+			(xy 92.71 156.21) (xy 97.79 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62399f2c-c898-4c1d-9ed6-e4a1edc4f0d3")
 	)
 	(wire
 		(pts
@@ -8689,16 +8900,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 156.21) (xy 92.71 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebd787b9-654c-4aad-ba90-4a4844b61a56")
-	)
-	(wire
-		(pts
 			(xy -115.57 173.99) (xy -99.06 173.99)
 		)
 		(stroke
@@ -9469,6 +9670,30 @@
 			)
 		)
 	)
+	(global_label "OutputCurrentSample-"
+		(shape input)
+		(at 132.08 -39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "754aa8b9-2fe4-4162-9e33-db9fdce18a01")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.7758 -39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "A_SW"
 		(shape input)
 		(at 67.31 60.96 180)
@@ -9879,30 +10104,6 @@
 	)
 	(global_label "InputCurrentSample-"
 		(shape input)
-		(at 21.59 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c333ad27-1d63-4a5a-b163-097c2f7396ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -1.6544 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "InputCurrentSample-"
-		(shape input)
 		(at 143.51 110.49 180)
 		(fields_autoplaced yes)
 		(effects
@@ -10288,6 +10489,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 46.99 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a4da893-5432-4186-b875-1ee498ef7576")
+		(property "Reference" "#PWR043"
+			(at 43.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 52.07 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 46.99 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dddb4a38-4906-4706-8962-b8493f24c779")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:EBWM2512F1L00S9")
 		(at 43.18 19.05 0)
 		(unit 1)
@@ -10553,83 +10831,6 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 46.99 129.54 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "10d17eae-6eea-4cde-9439-a49d42124b47")
-		(property "Reference" "#PWR061"
-			(at 43.18 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VA"
-			(at 52.07 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 46.99 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb0592a1-da2d-4b3f-8e0e-4a042982e1b6")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -11239,6 +11440,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V0")
+		(at 21.59 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ece589a-6112-4357-9275-091ccb46727b")
+		(property "Reference" "#PWR092"
+			(at 25.4 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN"
+			(at 17.78 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm_ThermalVias"
+			(at 21.59 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 21.59 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1adbcbd4-0793-492c-838d-fa3c310ff8b2")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR092")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+10V")
 		(at 31.75 95.25 90)
 		(unit 1)
@@ -11471,6 +11751,204 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 80.01 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "243d9d26-2012-4b3a-8bfe-805a9523256a")
+		(property "Reference" "#PWR056"
+			(at 80.01 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 82.55 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7668f15-5846-45fb-9dde-9d9d2a498800")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:WAFER-GH1_25-2PLB")
+		(at 127 -38.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "254306dd-4860-4a84-aa6e-64483a30a222")
+		(property "Reference" "CN2"
+			(at 120.65 -39.3701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WAFER-GH1_25-2PLB"
+			(at 120.65 -36.8301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCImport:WAFER-GH1_25-2PLB"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220527/44F824AAC8C2B617205E15955FF9C23D.pdf"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1x2P 间距:1.25mm 立贴 系列:GH"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3029368"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU(讯普)"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "WAFER-GH1.25-2PLB"
+			(at 127 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48e4d477-76ec-4dae-9977-d15154a0ef87")
+		)
+		(pin "2"
+			(uuid "328e12f5-995f-446f-a555-a1e7c300f138")
+		)
+		(pin "4"
+			(uuid "a3749adc-b7a7-466b-85d3-02bcd815452e")
+		)
+		(pin "3"
+			(uuid "6df7e546-6a16-4fc2-b0c8-f49872b264ab")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "CN2")
 					(unit 1)
 				)
 			)
@@ -11789,6 +12267,83 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 80.01 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a5f01cc-1fc3-4af3-8962-82e8f5f1f788")
+		(property "Reference" "#PWR032"
+			(at 80.01 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 82.55 133.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 80.01 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee911902-5006-41cd-9b5e-04411a84afb3")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -12525,6 +13080,121 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:BAV99T-7-F")
+		(at 49.53 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39c5ab51-4c8d-4805-abaf-4ad5745dad17")
+		(property "Reference" "D9"
+			(at 63.246 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAV99T-7-F"
+			(at 63.246 105.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:BAV99T-7-F"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Diodes-Incorporated-BAV99T-7-F_C161628.pdf"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-65℃~+150℃ 1 Pair Series Connection 1.25V@150mA 150mW 155mA 1A 2uA@75V 4ns 85V SOT-523 Fast Recovery / High Efficiency Diodes ROHS"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C161628"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "BAV99T-7-F"
+			(at 49.53 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66df8d8c-b93b-4e67-ae24-60c3bbaef42b")
+		)
+		(pin "2"
+			(uuid "5c95b220-51ae-449c-a919-6e8ea1473d59")
+		)
+		(pin "3"
+			(uuid "64ff7b82-b664-468a-9a47-fc7e46e3742a")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -13386,6 +14056,7 @@
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 97.79 156.21 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13393,10 +14064,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "49058066-bc04-4775-bd09-d161945643fe")
 		(property "Reference" "TP2"
-			(at 102.87 154.9399 90)
+			(at 102.87 157.4801 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13407,7 +14077,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 102.87 157.4799 90)
+			(at 102.87 154.9401 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13418,7 +14088,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 97.79 161.29 0)
+			(at 97.79 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13429,7 +14099,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 161.29 0)
+			(at 97.79 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14850,6 +15520,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V0")
+		(at 83.82 -39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f1ec04e-99e3-4b12-8726-7094a7dbc4b0")
+		(property "Reference" "#PWR086"
+			(at 80.01 -39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN"
+			(at 87.63 -39.3701 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm_ThermalVias"
+			(at 83.82 -39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 -39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 83.82 -39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4f3a9a6-81f1-4d58-b08f-e83be10ebf77")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 50.8 168.91 90)
 		(unit 1)
@@ -15087,85 +15836,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+1V0")
-		(at 21.59 171.45 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "664b5177-ca7c-4008-806b-2f030ea51bcf")
-		(property "Reference" "#PWR031"
-			(at 25.4 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN"
-			(at 17.78 171.4499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm_ThermalVias"
-			(at 21.59 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 21.59 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31616ed6-b9f8-4784-b1a9-3859da65d339")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 209.55 24.13 0)
 		(mirror y)
@@ -15320,6 +15990,84 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 -31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6753b099-6cb1-49cf-9497-84abf063ba7d")
+		(property "Reference" "#PWR085"
+			(at 76.2 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 -26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9632f5b-f30a-42d7-839e-d838fa3e3a30")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -16135,6 +16883,127 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:WAFER-GH1_25-2PLB")
+		(at 78.74 -38.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70753849-8313-40f3-97d7-94942f52731b")
+		(property "Reference" "CN1"
+			(at 72.39 -39.3701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WAFER-GH1_25-2PLB"
+			(at 72.39 -36.8301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCImport:WAFER-GH1_25-2PLB"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220527/44F824AAC8C2B617205E15955FF9C23D.pdf"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1x2P 间距:1.25mm 立贴 系列:GH"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3029368"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU(讯普)"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "WAFER-GH1.25-2PLB"
+			(at 78.74 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03449a8f-70c1-46fb-b52e-f30d73f8518a")
+		)
+		(pin "2"
+			(uuid "a3dc8cc2-03e6-4cc7-a08e-eb3b41c77a63")
+		)
+		(pin "4"
+			(uuid "491f2a7b-2fe7-49b5-898d-af82fdb731e3")
+		)
+		(pin "3"
+			(uuid "f7812b93-a9e0-4cd1-a8bf-084038261ecb")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "CN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 21.59 173.99 270)
 		(unit 1)
@@ -16450,83 +17319,6 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 86.36 124.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73bacc9c-190b-4b42-998f-ed3b7e642e4e")
-		(property "Reference" "#PWR060"
-			(at 82.55 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 91.44 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 86.36 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ce9fbe41-cd8e-4773-9045-33cee7d085d3")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -17866,9 +18658,8 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:BAV99T-7-F")
-		(at 49.53 97.79 0)
-		(mirror y)
+		(lib_id "power:+3V3")
+		(at 24.13 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17876,29 +18667,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "847a2530-7e83-4492-a922-b63ed28fc4c3")
-		(property "Reference" "D9"
-			(at 35.814 103.378 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV99T-7-F"
-			(at 35.814 105.918 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "JLCImport:BAV99T-7-F"
-			(at 49.53 97.79 0)
+		(fields_autoplaced yes)
+		(uuid "80bb06c4-001c-4f9a-927a-9a8fce2f33b3")
+		(property "Reference" "#PWR038"
+			(at 27.94 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17908,113 +18680,19 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Diodes-Incorporated-BAV99T-7-F_C161628.pdf"
-			(at 49.53 97.79 0)
-			(hide yes)
+		(property "Value" "+3V3"
+			(at 20.32 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Description" "-65℃~+150℃ 1 Pair Series Connection 1.25V@150mA 150mW 155mA 1A 2uA@75V 4ns 85V SOT-523 Fast Recovery / High Efficiency Diodes ROHS"
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C161628"
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "BAV99T-7-F"
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58b47202-8177-4783-8690-bb51fa8abcf4")
-		)
-		(pin "2"
-			(uuid "65dfbf48-3e45-490a-941f-91e815fad9b7")
-		)
-		(pin "3"
-			(uuid "9672797b-a52b-42c3-97c0-60e014bd55a0")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 46.99 124.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "853e161a-63e2-46c0-bf1a-a447cd454bfa")
-		(property "Reference" "#PWR059"
-			(at 43.18 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VA"
-			(at 52.07 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 124.46 0)
+			(at 24.13 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18025,7 +18703,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 124.46 0)
+			(at 24.13 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18035,8 +18713,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 46.99 124.46 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 24.13 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18047,12 +18725,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9bcabd2b-300d-41ae-8e30-a336dd20b29c")
+			(uuid "780f7433-9f0f-4c5c-a867-2bb9329cf6b4")
 		)
 		(instances
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR059")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -19590,6 +20268,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 86.36 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99a0df26-6ff1-4a88-ae86-18450b1f54e3")
+		(property "Reference" "#PWR059"
+			(at 82.55 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 91.44 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fc902f8-65ce-4fa4-86c8-7974184998af")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:TPS62933DRLR")
 		(at 40.64 191.77 0)
 		(unit 1)
@@ -19802,8 +20557,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 24.13 124.46 90)
+		(lib_id "power:GND")
+		(at 132.08 -36.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19812,9 +20567,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9a5351a1-5d08-4d35-aec5-ff55dedbec25")
-		(property "Reference" "#PWR047"
-			(at 27.94 124.46 0)
+		(uuid "9a358317-074a-43c0-aeb9-335589429d26")
+		(property "Reference" "#PWR091"
+			(at 138.43 -36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19824,19 +20579,19 @@
 				)
 			)
 		)
-		(property "Value" "+3V3A"
-			(at 20.32 124.4599 90)
+		(property "Value" "GND"
+			(at 135.89 -36.8301 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 24.13 124.46 0)
+			(at 132.08 -36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19847,7 +20602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 124.46 0)
+			(at 132.08 -36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19857,85 +20612,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 24.13 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d02bd87-66dc-4956-aa9b-afcd731d3957")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 80.01 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b754a25-ed3e-406e-a14d-434fbfac5b12")
-		(property "Reference" "#PWR056"
-			(at 80.01 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VA"
-			(at 82.55 133.858 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 80.01 135.89 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 -36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19946,12 +20624,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b074f84-a98d-46d6-9221-e6e4115e7f55")
+			(uuid "ab93f922-3801-49c9-95a8-24284e303413")
 		)
 		(instances
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR056")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -21321,83 +21999,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 80.01 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae6006ca-ec9b-4143-9020-1a972a0299c6")
-		(property "Reference" "#PWR032"
-			(at 80.01 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 82.55 154.178 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 80.01 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f0043c20-6f80-4b80-b0ab-4485bc57f0c2")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:INA241A3IDDFR")
 		(at 154.94 114.3 0)
 		(unit 1)
@@ -21922,6 +22523,85 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V0")
+		(at 21.59 171.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7ebef2a-1202-48aa-9a2f-8d992c1eea6d")
+		(property "Reference" "#PWR090"
+			(at 25.4 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN"
+			(at 17.78 171.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm_ThermalVias"
+			(at 21.59 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 21.59 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b65b547-11ce-44c6-93b7-e90fd1e22adc")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -23398,6 +24078,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 124.46 -31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb8bf029-6b98-4308-8db3-5a8df86a56a8")
+		(property "Reference" "#PWR089"
+			(at 124.46 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 -26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 -31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7071a2a5-5c24-4544-941b-bf8afee50d54")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 71.12 53.34 90)
 		(unit 1)
@@ -23739,6 +24497,83 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 86.36 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2c4b34f-9e56-4f06-af5c-42be9422542d")
+		(property "Reference" "#PWR061"
+			(at 82.55 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 91.44 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "324407ba-2617-4c4a-81d7-cd75a397efec")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -24238,6 +25073,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 76.2 -44.45 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8da1804-68a4-453a-a4aa-2b3846d8a72e")
+		(property "Reference" "#PWR084"
+			(at 76.2 -50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 -49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93e4386c-988a-407d-9cb6-47256c85c78c")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 63.5 124.46 90)
 		(unit 1)
@@ -24248,8 +25161,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d998c60b-b89c-4325-8705-bfe6320e24a4")
-		(property "Reference" "#PWR038"
+		(uuid "da4bc8b9-4789-4737-ac54-e2f5b669d983")
+		(property "Reference" "#PWR047"
 			(at 67.31 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24260,7 +25173,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3A"
 			(at 59.69 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24305,12 +25218,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "79daca91-fadc-4a1b-912a-172b555542ea")
+			(uuid "9375a75c-f161-42a0-ba5f-f43457cc5993")
 		)
 		(instances
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR038")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -24620,6 +25533,83 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 46.99 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e04d2de2-6bff-4a20-9ce0-f039c9f37abc")
+		(property "Reference" "#PWR060"
+			(at 43.18 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 52.07 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 46.99 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a2f14af-d317-416f-97b0-d0ea3bd8662e")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -25397,6 +26387,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 124.46 -44.45 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee862d71-f39f-4b60-b16f-e8ee626430d4")
+		(property "Reference" "#PWR088"
+			(at 124.46 -50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 -49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 -44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f127743-11ae-46a2-81cc-1246a8561bfd")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:BAV99T-7-F")
 		(at 49.53 78.74 0)
 		(unit 1)
@@ -25951,83 +27019,6 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 86.36 129.54 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f382b440-036a-407a-a112-be94546b096e")
-		(property "Reference" "#PWR043"
-			(at 82.55 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 91.44 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d4a2784-4e16-45c2-a58e-e8f1c8d6eb92")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -26665,6 +27656,85 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 -36.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc32cc06-209b-4c62-93cf-c8a911816f3e")
+		(property "Reference" "#PWR087"
+			(at 90.17 -36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.63 -36.8301 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 -36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 -36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 83.82 -36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e2e949b-5fc7-4745-98ca-455fe225d7aa")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)

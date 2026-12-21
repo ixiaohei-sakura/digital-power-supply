@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.15,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -211,7 +211,8 @@
       ],
       "track_widths": [
         0.0,
-        0.12
+        0.12,
+        0.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -683,7 +684,7 @@
         "uuid": "0a6f980c-8990-4498-a45f-5f179deddbb5"
       }
     ],
-    "used_designators": "Q1-4,D1-6,D10-11,#PWR1-27,#PWR33,#PWR53,#PWR60-79,L1-3,C1-40,C46-48,C56,J1-2,R1-10,R19-28,U1-4,U6-7,U18",
+    "used_designators": "Q1-4,D1-6,D9-11,#PWR1-27,#PWR32-33,#PWR38,#PWR43,#PWR47,#PWR53,#PWR56,#PWR59-92,L1-3,C1-40,C46-48,C56,J1-2,R1-10,R19-28,U1-4,U6-7,U18-19,CN1-2",
     "variants": []
   },
   "sheets": [
