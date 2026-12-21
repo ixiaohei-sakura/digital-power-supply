@@ -6260,6 +6260,12 @@
 		(uuid "73b2b429-8de8-4725-b32b-067e3d83cb90")
 	)
 	(junction
+		(at 22.86 191.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77aea9f0-727e-4f44-b008-7836acfd3b4c")
+	)
+	(junction
 		(at 80.01 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6510,6 +6516,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4deac4e-d2e2-46c3-a5bd-4a8c79446c2e")
+	)
+	(junction
+		(at 27.94 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d51cb148-2707-4dcc-b10a-2782e4e46426")
 	)
 	(junction
 		(at 214.63 20.32)
@@ -6837,6 +6849,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 191.77) (xy 22.86 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ab4a3ca-20c7-4c87-bc9d-c2ce6efbe6af")
+	)
+	(wire
+		(pts
 			(xy -78.74 168.91) (xy -69.85 168.91)
 		)
 		(stroke
@@ -6964,6 +6986,16 @@
 			(type default)
 		)
 		(uuid "27322950-bd02-4455-a0e6-80b98402d879")
+	)
+	(wire
+		(pts
+			(xy 27.94 194.31) (xy 30.48 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28b86682-b3d7-4a57-b9b2-164d840938b3")
 	)
 	(wire
 		(pts
@@ -7114,6 +7146,16 @@
 			(type default)
 		)
 		(uuid "3f892b52-225a-41f8-bc0f-0300b64e4879")
+	)
+	(wire
+		(pts
+			(xy 22.86 191.77) (xy 30.48 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f93c8aa-d9f7-429f-a06e-b235db4e03f5")
 	)
 	(wire
 		(pts
@@ -8157,6 +8199,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 193.04) (xy 27.94 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad926301-4805-4f88-8fb7-f6f80aea21ce")
+	)
+	(wire
+		(pts
 			(xy 67.31 181.61) (xy 80.01 181.61)
 		)
 		(stroke
@@ -8317,7 +8369,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 191.77) (xy 30.48 191.77)
+			(xy 21.59 191.77) (xy 22.86 191.77)
 		)
 		(stroke
 			(width 0)
@@ -8357,7 +8409,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 194.31) (xy 30.48 194.31)
+			(xy 21.59 194.31) (xy 27.94 194.31)
 		)
 		(stroke
 			(width 0)
@@ -9827,6 +9879,30 @@
 	)
 	(global_label "InputCurrentSample-"
 		(shape input)
+		(at 21.59 151.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c333ad27-1d63-4a5a-b163-097c2f7396ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -1.6544 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "InputCurrentSample-"
+		(shape input)
 		(at 143.51 110.49 180)
 		(fields_autoplaced yes)
 		(effects
@@ -10126,85 +10202,6 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V0")
-		(at 21.59 151.13 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07d25ba5-b3cf-4190-8f62-9efac1b1110d")
-		(property "Reference" "#PWR053"
-			(at 25.4 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN"
-			(at 17.78 151.1299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm_ThermalVias"
-			(at 21.59 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 21.59 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ade25e18-277c-47ea-8c0b-48d569177132")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -12366,6 +12363,87 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 25.4 152.4 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3636e6e6-81ac-486e-adbc-03dce1184023")
+		(property "Reference" "C56"
+			(at 24.1299 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u"
+			(at 26.6699 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 25.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 15.24 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f83d80d9-7bdf-443f-b6ff-14b5bbc6ad64")
+		)
+		(pin "2"
+			(uuid "d7386951-b026-410f-bc88-3a97b17887a7")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -18401,87 +18479,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 25.4 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "89728f58-acd2-47e0-9f09-7192e771535e")
-		(property "Reference" "C48"
-			(at 24.1299 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10u"
-			(at 26.6699 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 25.4 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 15.24 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5cf2da74-0a53-4bd5-9aa1-738ba6f01dde")
-		)
-		(pin "2"
-			(uuid "25402115-ffa1-47db-87e1-7f447a4d7db9")
-		)
-		(instances
-			(project "digital_power_supply"
-				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
-					(reference "C48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at -91.44 138.43 0)
 		(mirror x)
 		(unit 1)
@@ -20746,6 +20743,87 @@
 			(project "digital_power_supply"
 				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 25.4 193.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a39898e8-93c4-474f-a869-a7fecd402c45")
+		(property "Reference" "C48"
+			(at 24.1299 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u"
+			(at 26.6699 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 25.4 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 15.24 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82f0d603-81fe-4da5-881d-bba52b416ecc")
+		)
+		(pin "2"
+			(uuid "46a169e2-ff92-40c5-8a2d-326386a7c919")
+		)
+		(instances
+			(project "digital_power_supply"
+				(path "/0a6f980c-8990-4498-a45f-5f179deddbb5/6e7d80b0-54bb-46b3-9658-ba38c5f46593"
+					(reference "C48")
 					(unit 1)
 				)
 			)
