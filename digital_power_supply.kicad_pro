@@ -518,7 +518,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.12,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -529,9 +529,9 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.12,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -684,7 +684,7 @@
         "uuid": "0a6f980c-8990-4498-a45f-5f179deddbb5"
       }
     ],
-    "used_designators": "Q1-4,D1-6,D9-11,#PWR1-27,#PWR32-33,#PWR38,#PWR43,#PWR47,#PWR53,#PWR56,#PWR59-92,L1-3,C1-40,C46-48,C56,J1-2,R1-10,R19-28,U1-4,U6-7,U18-19,CN1-2",
+    "used_designators": "Q1-4,D1-7,D9-11,#PWR1-29,#PWR32-33,#PWR38,#PWR43-44,#PWR47,#PWR53-54,#PWR56-135,L1-7,C1-41,C44-48,C50-53,C56-66,J1-2,R1-14,R17-28,U1-4,U6-7,U18-22,CN1-2,H1,TP1-3",
     "variants": []
   },
   "sheets": [
