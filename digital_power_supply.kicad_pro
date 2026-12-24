@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.15,
+          "min_clearance": 0.1,
           "min_island_area": 10.0,
           "min_thickness": 0.15,
           "pad_connection": 2,
@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -495,7 +492,6 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
-      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -543,8 +539,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -688,7 +684,7 @@
         "uuid": "0a6f980c-8990-4498-a45f-5f179deddbb5"
       }
     ],
-    "used_designators": "#PWR1-27,#PWR32-33,#PWR38,#PWR43,#PWR47,#PWR52-53,#PWR55-56,#PWR59-96,#PWR106,C1-40,C46-48,C56-60,C63,C67-71,CN1-2,D1-6,D9-11,J1-2,L1-3,L7-10,Q1-4,R1-10,R19-28,U1-4,U6-7,U18-19",
+    "used_designators": "Q1-4,D1-7,D9-15,#PWR1-38,#PWR43-44,#PWR47,#PWR53-54,#PWR56-145,L1-7,L11,C1-41,C43-53,C56-66,C72-85,J1-2,R1-14,R17-45,U1-4,U6-7,U15,U18-22,CN1-4,H1-4,TP1-3,X1,Re1,SW1-6",
     "variants": []
   },
   "sheets": [
