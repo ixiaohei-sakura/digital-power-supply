@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 1.0,
-          "corner_smoothing": 2,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.15,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,7 +76,96 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|101330000|147030000|16a80dc2-e20e-4ade-b851-f179a33debad|3be30c73-a7f3-45de-bc81-e3027905cccd",
+          ""
+        ],
+        [
+          "copper_edge_clearance|51843750|135513750|16a80dc2-e20e-4ade-b851-f179a33debad|c873ddf3-f43e-448d-aca9-d99f163cd361",
+          ""
+        ],
+        [
+          "copper_edge_clearance|51843750|138120417|16a80dc2-e20e-4ade-b851-f179a33debad|c0657c69-a60e-4d8c-807b-e36708986ca2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|51843750|140727083|16a80dc2-e20e-4ade-b851-f179a33debad|3d6ae41a-68b8-4a69-bfe8-6cb55179f92c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|51843750|143333750|16a80dc2-e20e-4ade-b851-f179a33debad|6d09fed4-6e52-484d-a552-334c0c6cff24",
+          ""
+        ],
+        [
+          "copper_edge_clearance|53330000|107075000|16a80dc2-e20e-4ade-b851-f179a33debad|445326f6-8e0e-4d66-b7ed-6c9f9397fe16",
+          ""
+        ],
+        [
+          "copper_edge_clearance|53330000|149030000|16a80dc2-e20e-4ade-b851-f179a33debad|2094cbae-56d3-49cd-847c-c79909a16e9b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|56778576|148848832|16a80dc2-e20e-4ade-b851-f179a33debad|5642ecb1-b857-4e25-97cf-77a38fa02e52",
+          ""
+        ],
+        [
+          "copper_edge_clearance|61728425|148848832|16a80dc2-e20e-4ade-b851-f179a33debad|eb167c08-164b-4bf5-8c11-177e0ea32858",
+          ""
+        ],
+        [
+          "copper_edge_clearance|62145000|148550000|16a80dc2-e20e-4ade-b851-f179a33debad|f884cc18-96b7-4593-9c68-26cfd3dbb614",
+          ""
+        ],
+        [
+          "copper_edge_clearance|63605000|148550000|16a80dc2-e20e-4ade-b851-f179a33debad|721d61ac-60d6-485f-bb67-7475cb9d841c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|64500535|148910000|16a80dc2-e20e-4ade-b851-f179a33debad|6911978d-b662-405c-ba42-5cff0482c221",
+          ""
+        ],
+        [
+          "copper_edge_clearance|65065000|148550000|16a80dc2-e20e-4ade-b851-f179a33debad|107d0b4f-983b-4219-a18a-2a23be0df1e9",
+          ""
+        ],
+        [
+          "copper_edge_clearance|66525000|148550000|16a80dc2-e20e-4ade-b851-f179a33debad|5fffee97-028c-4422-aa67-1a39e5a31337",
+          ""
+        ],
+        [
+          "copper_edge_clearance|68510000|148525000|16a80dc2-e20e-4ade-b851-f179a33debad|79104883-1b97-4a4e-ad66-82844ed2a4f7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|73200535|148910000|16a80dc2-e20e-4ade-b851-f179a33debad|7622d16b-c76c-4048-9256-a729d2ff60c0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|76000000|148910000|16a80dc2-e20e-4ade-b851-f179a33debad|f087da36-d805-410b-9038-212752b4fe18",
+          ""
+        ],
+        [
+          "copper_edge_clearance|82200000|148910000|16a80dc2-e20e-4ade-b851-f179a33debad|391f6cf0-5704-4b3a-b3fe-dd83d69124f2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|99330000|107030000|16a80dc2-e20e-4ade-b851-f179a33debad|95422e5f-9b7c-4e39-b04c-e73851631df1",
+          ""
+        ],
+        [
+          "courtyards_overlap|76195000|122875000|ea454d3d-958c-43f4-a158-85613fad7211|f53fc9d3-8f8d-4c6a-acd7-0841e33a1eca",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|53330000|109020000|445326f6-8e0e-4d66-b7ed-6c9f9397fe16|227f5baa-0918-4d80-8b54-ae6b02b2c45b",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|99330000|109020000|95422e5f-9b7c-4e39-b04c-e73851631df1|8ff9b96c-2fd5-4893-a4df-0676d2a50941",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },

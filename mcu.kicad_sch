@@ -4859,6 +4859,10 @@
 		(uuid "3341940a-8902-42c8-91ba-ca55e48b5c8f")
 	)
 	(no_connect
+		(at 191.77 138.43)
+		(uuid "717368df-02a1-47e4-b524-062fe7bf0d0a")
+	)
+	(no_connect
 		(at 120.65 146.05)
 		(uuid "720a6168-8ff6-4167-b242-614e676dc336")
 	)
@@ -4869,6 +4873,10 @@
 	(no_connect
 		(at 165.1 12.7)
 		(uuid "d92b86c1-76a0-4ac1-ba9d-a5ff7fb8ff12")
+	)
+	(no_connect
+		(at 193.04 133.35)
+		(uuid "eecb7b3f-e36d-498f-af0b-fef9adf0f4cb")
 	)
 	(no_connect
 		(at 165.1 26.67)
@@ -5173,16 +5181,6 @@
 			(type default)
 		)
 		(uuid "56eeaa86-e054-46b0-a3a5-a7d0127dee66")
-	)
-	(wire
-		(pts
-			(xy 196.85 133.35) (xy 193.04 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60f31adc-ba84-44c1-958d-7207f3a8e08b")
 	)
 	(wire
 		(pts
@@ -5864,6 +5862,30 @@
 		)
 		(uuid "fd8aea2c-38bf-48aa-a5a3-908a4432e56b")
 	)
+	(global_label "EXSW4"
+		(shape input)
+		(at 92.71 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "003c107a-cf56-4c98-b6eb-ae23fb1cc22c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.9241 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Inductor_Current"
 		(shape input)
 		(at 44.45 53.34 180)
@@ -5912,9 +5934,33 @@
 			)
 		)
 	)
+	(global_label "PG_5"
+		(shape input)
+		(at 44.45 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "108becb5-66df-4fd2-9b46-c5574244b8bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 36.7477 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "EXLED1"
 		(shape input)
-		(at 16.51 15.24 180)
+		(at 44.45 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5924,7 +5970,7 @@
 		)
 		(uuid "161095a5-e812-42d4-8940-e947689dbb57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.5097 15.24 0)
+			(at 34.4497 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5973,6 +6019,30 @@
 		(uuid "18cb75a2-af50-464d-bacf-5d15e7e82259")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 107.8508 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Control_Loop_Execution_Trig"
+		(shape input)
+		(at 92.71 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e547213-aa76-4c60-8dcc-87dc895708e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.6066 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6104,6 +6174,30 @@
 			)
 		)
 	)
+	(global_label "EXLED2"
+		(shape input)
+		(at 44.45 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c52ef41-d30d-4d74-b0e0-09aa32b287e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.4497 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "BLInput"
 		(shape input)
 		(at 92.71 71.12 0)
@@ -6200,54 +6294,6 @@
 			)
 		)
 	)
-	(global_label "EXSW4"
-		(shape input)
-		(at 15.24 5.08 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "375130f2-d486-4455-ba55-cd071b4b1ac6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.0259 5.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "EXLED4"
-		(shape input)
-		(at 16.51 30.48 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3ebc0e37-8f68-438e-bb57-2bd75e7fae40")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.5097 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "BSide_Volt_Amped"
 		(shape input)
 		(at 19.05 66.04 180)
@@ -6309,54 +6355,6 @@
 		(uuid "4748b6e8-8f0c-4ea8-bf6c-18a084e8670b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 28.3416 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "EXSW1"
-		(shape input)
-		(at 15.24 -2.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4d0fa222-6599-409a-8ad3-b5264a3ee3a3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.0259 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "EXLED3"
-		(shape input)
-		(at 16.51 25.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4dc73303-5656-4748-b95b-fba8b529d7f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.5097 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,30 +6435,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "Control_Loop_Execution_Trig"
-		(shape input)
-		(at 44.45 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e2692df-6ff0-4e11-b2e5-e7c498bc2b75")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.5534 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6632,6 +6606,30 @@
 			)
 		)
 	)
+	(global_label "EXSW5"
+		(shape input)
+		(at 44.45 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "790bd99f-4e46-46f5-8b6b-5123e449c4c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.2359 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Inductor_Current"
 		(shape input)
 		(at 120.65 90.17 0)
@@ -6704,6 +6702,30 @@
 			)
 		)
 	)
+	(global_label "PG_5A"
+		(shape input)
+		(at 44.45 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c8280ab-5f00-4ad8-9e75-83bca8d177c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.6591 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MCU_RX"
 		(shape bidirectional)
 		(at 92.71 48.26 0)
@@ -6752,30 +6774,6 @@
 			)
 		)
 	)
-	(global_label "EXSW5"
-		(shape input)
-		(at 15.24 7.62 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "83f3d537-d306-41ca-a412-657036644702")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.0259 7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ADC_Sampling_Trig"
 		(shape input)
 		(at 180.34 123.19 180)
@@ -6797,6 +6795,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "EXSW3"
+		(shape input)
+		(at 92.71 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ebd51b4-373e-4762-91ea-64171daf14c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.9241 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -6872,30 +6894,6 @@
 			)
 		)
 	)
-	(global_label "EXLED2"
-		(shape input)
-		(at 16.51 20.32 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7ea1739-dc1b-4c52-b693-e95133bf4eb3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.5097 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ASide_Volt_Amped"
 		(shape input)
 		(at 19.05 55.88 180)
@@ -6909,6 +6907,30 @@
 		(uuid "b8c75994-adcc-4139-9f8c-d3938f5ff9c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at -0.8079 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "EXLED4"
+		(shape input)
+		(at 44.45 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb8cef50-54d9-4633-a2f1-72ee1dfbbaa0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.4497 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6965,6 +6987,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "EXSW2"
+		(shape input)
+		(at 92.71 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c852a544-796e-4bc1-a54a-5f79f78cf9e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.9241 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7157,6 +7203,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "EXLED3"
+		(shape input)
+		(at 44.45 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d0b00344-c3a2-4a4a-93d5-1a28eaa6cebc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.4497 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7376,9 +7446,9 @@
 			)
 		)
 	)
-	(global_label "EXSW3"
+	(global_label "PG_10"
 		(shape input)
-		(at 15.24 2.54 180)
+		(at 44.45 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7386,9 +7456,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e8a67414-1bf7-4c5d-812c-2b7a62596488")
+		(uuid "e96a67a6-92c5-4321-aa28-c5d0dd112f33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.0259 2.54 0)
+			(at 35.5382 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7557,30 +7627,6 @@
 		(uuid "fd6dbe2b-58a7-46f8-946e-5719a470210e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 89.0597 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "EXSW2"
-		(shape input)
-		(at 15.24 0 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fdc1c4de-fe7b-438b-9d86-960d38c984c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 6.0259 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

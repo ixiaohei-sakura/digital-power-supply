@@ -7146,6 +7146,16 @@
 		)
 		(uuid "960dfa59-8e46-4351-8c2d-c45326c37553")
 	)
+	(text "Cap: ERG50V330M8X16"
+		(exclude_from_sim no)
+		(at 58.674 36.068 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c8c4f71f-0bbe-4ebf-96d6-a2e0b50d90e3")
+	)
 	(junction
 		(at 55.88 194.31)
 		(diameter 0)
@@ -11240,30 +11250,6 @@
 			)
 		)
 	)
-	(global_label "PG_5V"
-		(shape input)
-		(at 115.57 179.07 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "392d5c27-1cf8-46a7-a828-b52da2165c36")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.3609 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "LowCurrentSample-"
 		(shape input)
 		(at 134.62 52.07 180)
@@ -11504,6 +11490,30 @@
 			)
 		)
 	)
+	(global_label "PG_5A"
+		(shape input)
+		(at 49.53 177.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cda8882-cf5d-4858-b19f-d03249b8edb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.3209 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "B_SW"
 		(shape input)
 		(at 167.64 33.02 0)
@@ -11672,6 +11682,30 @@
 			)
 		)
 	)
+	(global_label "PG_5"
+		(shape input)
+		(at 49.53 153.67 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "871321aa-4292-4f1d-aad1-f0dbd06f9f5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.2323 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "AHGate"
 		(shape input)
 		(at 67.31 58.42 180)
@@ -11717,6 +11751,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "PG_10"
+		(shape input)
+		(at 49.53 201.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91c26f13-06d9-4bab-85fb-36a393810b24")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.4418 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -11781,30 +11839,6 @@
 		(uuid "9dc97dbf-e46d-4cd5-a90d-7a26205f7405")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 99.5052 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "PG_5VA"
-		(shape input)
-		(at 115.57 176.53 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a5e316b1-69ef-4774-afd3-746fe2d2b65e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.4495 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12149,30 +12183,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "PG_10V"
-		(shape input)
-		(at 115.57 181.61 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "de54f133-6047-4fec-89fb-ce64e804131d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.5704 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -14703,7 +14713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 60.6552 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -17994,7 +18004,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 49.2252 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -18489,7 +18499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 237.7948 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -25205,7 +25215,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 249.2248 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -28817,7 +28827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 226.3648 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -33251,7 +33261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 65.7352 26.67 0)
 			(hide yes)
 			(show_name no)
